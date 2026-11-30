@@ -1,0 +1,32 @@
+{
+  "id": "autotype",
+  "name": "AutoType",
+  "version": "1.0.0",
+  "description": "Types your text into Google Docs in your own typing style, with draft revisions and natural breaks.",
+  "entry": "autotype_web.py",
+  "path": "/",
+  "icon": "app.ico",
+  "startupTimeout": 60,
+  "syncRequirements": true,
+  "requires": [],
+  "actions": [
+    {
+      "name": "type_text",
+      "label": "Send to AutoType (Final)",
+      "accepts": "text"
+    },
+    {
+      "name": "draft_text",
+      "label": "Send to AutoType (Draft)",
+      "accepts": "text"
+    }
+  ],
+  "publishExclude": [
+    "build/",
+    "dist/",
+    "release/",
+    "typing_profile.json",
+    "typing_session.json",
+    "natural_typer.backup.py"
+  ]
+}
